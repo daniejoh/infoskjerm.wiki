@@ -47,7 +47,7 @@ async getRealTimeData () {
 This will get 10 of the next depatures from Forskingsparken (both tram and metro).
 59600 is the id of Forskingsparken
 
-Note: If you want to use this for yourself, you have to import axios somewhere.
+Note: If you want to use this for yourself, you have to import [Axios](https://www.npmjs.com/package/axios) somewhere.
 ```javascript
 import axios from 'axios';
 ```
