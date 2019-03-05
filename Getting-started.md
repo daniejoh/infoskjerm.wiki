@@ -15,12 +15,14 @@ To get started you have to do a couple of things:
 ## 2.
 This is where it can get confusing. Contact me at daniejoh@ifi.uio.no if you get stuck.
 * [How to clone repository](https://help.github.com/en/articles/cloning-a-repository)
+
 Once you have the repository you need to make a [branch](https://help.github.com/en/articles/about-branches).
 Navigate into the repository and run this in the terminal:
 ```bash
 git checkout YOUR_USERNAME
 ```
 Where you replace YOUR_USERNAME with your UiO username (or any other).
+
 Now it should have created a branch and you can experiment freely.
 First time running you will need to download some packages. Do this by running:
 ```
