@@ -1,7 +1,7 @@
 # Getting started
 To get started you have to do a couple of things:
 1. Install git, Node, npm and vue.
-2. Clone the repository and make a branch.
+2. Clone the repository and make a branch. !!NB change to Fork
 
 
 ## 1.
